@@ -136,6 +136,7 @@ const CAREER_TRACKS: CareerTrack[] = [
           { name: 'Java Master Track', slug: 'java' },
           { name: 'Spring Boot 3 & 4 Backend', slug: 'springboot' },
           { name: 'Node.js Architecture', slug: 'nodejs' },
+          { name: 'Frappe Framework & ERPNext', slug: 'frappe' },
         ],
       },
       {

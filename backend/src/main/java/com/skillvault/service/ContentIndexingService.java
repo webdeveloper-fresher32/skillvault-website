@@ -293,6 +293,7 @@ public class ContentIndexingService {
         if ("LangChain".equalsIgnoreCase(name)) return "LangChain Orchestration";
         if ("LangGraph".equalsIgnoreCase(name)) return "LangGraph Multi-Agent Workflows";
         if ("MCP".equalsIgnoreCase(name) || "MCPs".equalsIgnoreCase(name)) return "Model Context Protocol (MCP)";
+        if ("Frappe".equalsIgnoreCase(name)) return "Frappe Framework & ERPNext";
         return name.replaceAll("([a-z])([A-Z])", "$1 $2");
     }
 
@@ -373,7 +374,7 @@ public class ContentIndexingService {
             return "Frontend";
         }
         // Backend
-        if (n.equals("java") || n.equals("springboot") || n.equals("nodejs") || n.equals("nestjs") || n.equals("paymentgateways")) {
+        if (n.equals("java") || n.equals("springboot") || n.equals("nodejs") || n.equals("nestjs") || n.equals("paymentgateways") || n.equals("frappe")) {
             return "Backend";
         }
         // Databases
